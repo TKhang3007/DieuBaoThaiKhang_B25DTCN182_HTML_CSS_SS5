@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Ý Kiến Phản Hồi</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+        .container {
+            width: 450px;
+            margin: 40px auto;
+            border: 1px solid #ccc;
+            padding: 20px;
+        }
+        h1 {
+            background-color: #1e90ff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin: -20px -20px 20px -20px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 2px solid #1e90ff;
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        textarea {
+            height: 120px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            width: 100%;
+            background-color: #00bfff;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ý Kiến Phản Hồi tới Nha Sỹ</h1>
+        <form>
+            <label for="name">Họ và tên:</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+
+            <label for="feedback">Phản hồi của bạn:</label>
+            <textarea id="feedback" name="feedback"></textarea>
+
+            <button type="submit">Gửi ý kiến</button>
+        </form>
+    </div>
+</body>
+</html>
